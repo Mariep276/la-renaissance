@@ -352,7 +352,7 @@ button:focus-visible {
     width: 100%;
     padding: 50px 8%;
     background: var(--burgundy);
-    color: var(--ivory);
+    color: var(--gold);
     border: 1px solid var(--gold);
     border-radius: var(--radius);
     box-shadow: var(--shadow);
@@ -464,7 +464,7 @@ button:focus-visible {
 }
 
 .card-content p {
-    color: var(--ivory);
+    color: var(--gold);
     margin-bottom: 0;
 }
 
@@ -1143,4 +1143,68 @@ img[src$="the-royal-ballroom.png"] {
         grid-template-columns: 1fr;
         gap: 18px;
     }
+}
+/* Gold footer typography */
+.site-footer,
+.site-footer p,
+.site-footer a,
+.site-footer h2,
+.site-footer .footer-links a,
+.site-footer .footer-bottom {
+    color: var(--gold);
+}
+/* Gold footer typography */
+.site-footer,
+.site-footer p,
+.site-footer a,
+.site-footer h2,
+.site-footer .footer-links a,
+.site-footer .footer-bottom {
+    color: var(--gold);
+}
+/* ========================================
+   SIGNATURE CHAMPAGNE GOLD TYPOGRAPHY
+======================================== */
+
+.site-header,
+.nav-links a,
+.hero-content,
+.hero-content p,
+.royal-panel,
+.royal-panel p,
+.royal-panel i,
+.royal-card,
+.feature-card,
+.card-content,
+.card-content p,
+.era-card,
+.era-card p,
+.era-date,
+.occasion-grid p,
+.contact-form,
+.contact-form label,
+.lightbox,
+.lightbox-details,
+.site-footer,
+.site-footer p,
+.site-footer a,
+.site-footer h2,
+.site-footer .footer-links a,
+.site-footer .footer-bottom {
+    color: var(--gold);
+}
+
+/* Preserve button contrast */
+
+.gold-button {
+    color: var(--burgundy);
+}
+
+.burgundy-button {
+    color: var(--gold);
+}
+
+.social-icons a:hover,
+.social-icons span:hover {
+    color: var(--burgundy);
 }
